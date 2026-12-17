@@ -1,5 +1,5 @@
 crossplane-function-sdk-python==0.15.1
-pydantic==2.12.4
+pydantic==2.14.4
 # Cloud SDKs for spec.heartbeat.read=directApi (cloud_read.py). Imported lazily,
 # but MUST be present in the function image or the direct peer-read raises
 # CloudReadError -> readable=False -> the election fail-safe holds the secondary
