@@ -6,6 +6,6 @@ pydantic==2.14.4
 # at standby forever (silently). All three ship so directApi works for any
 # provider, including cross-cloud sets where one CP reads a peer on another cloud.
 boto3==1.44.23
-azure-identity==1.19.0
-azure-mgmt-resource==23.2.0
+azure-identity==1.27.1
+azure-mgmt-resource==23.4.0
 google-cloud-storage==2.19.0
