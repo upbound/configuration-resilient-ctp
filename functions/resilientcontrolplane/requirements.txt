@@ -8,4 +8,4 @@ pydantic==2.14.4
 boto3==1.45.5
 azure-identity==1.27.1
 azure-mgmt-resource==26.0.0
-google-cloud-storage==2.19.0
+google-cloud-storage==3.18.2
